@@ -1,0 +1,145 @@
+{
+	"profileUrl": "https://scholar.google.ca/citations?hl=en&user=QXNsLS4AAAAJ",
+	"userId": "QXNsLS4AAAAJ",
+	"lastSynced": "2026-12-08",
+	"metrics": {
+		"citations": 2205,
+		"citationsSince2021": 2178,
+		"hIndex": 10,
+		"hIndexSince2021": 9,
+		"i10Index": 10,
+		"i10IndexSince2021": 9
+	},
+	"papers": [
+		{
+			"id": "structured-info-extraction-llms-2024",
+			"title": "Structured information extraction from scientific text with large language models",
+			"authors": "J. Dagdelen, A. Dunn, S. Lee, N. Walker, A. S. Rosen, G. Ceder, K. A. Persson, A. Jain",
+			"venue": "Nature Communications 15(1), 1418",
+			"year": 2024,
+			"citations": 1674,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1038/s41467-024-45563-x"
+		},
+		{
+			"id": "domain-specific-pretraining-ner-2022",
+			"title": "Quantifying the advantage of domain-specific pre-training on named entity recognition tasks in materials science",
+			"authors": "A. Trewartha, N. Walker, H. Huo, S. Lee, K. Cruse, J. Dagdelen, A. Dunn, K. A. Persson, G. Ceder, A. Jain",
+			"venue": "Patterns 3(4), 100488",
+			"year": 2022,
+			"citations": 313,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1016/j.patter.2022.100488"
+		},
+		{
+			"id": "ising-crossover-vae-2020",
+			"title": "Deep learning on the 2-dimensional Ising model to extract the crossover region with a variational autoencoder",
+			"authors": "N. Walker, K.-M. Tam, M. Jarrell",
+			"venue": "Scientific Reports 10(1), 13047",
+			"year": 2020,
+			"citations": 69,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1038/s41598-020-69848-5"
+		},
+		{
+			"id": "gold-nanorod-llms-2023",
+			"title": "Extracting structured seed-mediated gold nanorod growth procedures from scientific text with LLMs",
+			"authors": "N. Walker, S. Lee, J. Dagdelen, K. Cruse, S. Gleason, A. Dunn, G. Ceder, A. P. Alivisatos, K. A. Persson, A. Jain",
+			"venue": "Digital Discovery 2(6), 1768–1782",
+			"year": 2023,
+			"citations": 34,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1039/d3dd00019b"
+		},
+		{
+			"id": "structural-changes-unsupervised-2018",
+			"title": "Identifying structural changes with unsupervised machine learning methods",
+			"authors": "N. Walker, K.-M. Tam, B. Novak, M. Jarrell",
+			"venue": "Physical Review E 98(5), 053305",
+			"year": 2018,
+			"citations": 28,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1103/physreve.98.053305"
+		},
+		{
+			"id": "covid19-mitigation-us-2020",
+			"title": "Effect of mitigation measures on the spreading of COVID-19 in hard-hit states in the US",
+			"authors": "K.-M. Tam, N. Walker, J. Moreno",
+			"venue": "PLoS One 15(11), e0240877",
+			"year": 2020,
+			"citations": 27,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1371/journal.pone.0240877"
+		},
+		{
+			"id": "covid19-louisiana-2020",
+			"title": "Projected development of COVID-19 in Louisiana",
+			"authors": "K.-M. Tam, N. Walker, J. Moreno",
+			"venue": "arXiv:2004.02859",
+			"year": 2020,
+			"citations": 18,
+			"category": "Preprint",
+			"url": "https://arxiv.org/abs/2004.02859"
+		},
+		{
+			"id": "covid19-state-reopening-2022",
+			"title": "Influence of state reopening policies in COVID-19 mortality",
+			"authors": "K.-M. Tam, N. Walker, J. Moreno",
+			"venue": "Scientific Reports 12(1), 1677",
+			"year": 2022,
+			"citations": 14,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1038/s41598-022-05286-9"
+		},
+		{
+			"id": "anisotropic-ising-vae-2023",
+			"title": "Application of the variational autoencoder to detect the critical points of the anisotropic Ising model",
+			"authors": "A. Baul, N. Walker, J. Moreno, K.-M. Tam",
+			"venue": "Physical Review E 107(4), 045301",
+			"year": 2023,
+			"citations": 10,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1103/physreve.107.045301"
+		},
+		{
+			"id": "quantum-clusters-nn-2022",
+			"title": "Neural network solver for small quantum clusters",
+			"authors": "N. Walker, S. Kellar, Y. Zhang, K.-M. Tam, J. Moreno",
+			"venue": "Crystals 12(9), 1269",
+			"year": 2022,
+			"citations": 10,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.3390/cryst12091269"
+		},
+		{
+			"id": "infocgan-ising-2021",
+			"title": "InfoCGAN classification of 2D square Ising configurations",
+			"authors": "N. Walker, K.-M. Tam",
+			"venue": "Machine Learning: Science and Technology 2(2), 025001",
+			"year": 2021,
+			"citations": 6,
+			"category": "Journal Article",
+			"url": "https://doi.org/10.1088/2632-2153/abcc45"
+		},
+		{
+			"id": "lsu-dissertation-2020",
+			"title": "Identifying Structure Transitions Using Machine Learning Methods",
+			"authors": "N. Walker",
+			"venue": "PhD Dissertation, Louisiana State University",
+			"year": 2020,
+			"citations": 1,
+			"category": "Dissertation",
+			"url": "https://repository.lsu.edu/gradschool_dissertations/5311"
+		},
+		{
+			"id": "interatomic-potential-nn-2019",
+			"title": "Interatomic Potential in a Simple Dense Neural Network Representation",
+			"authors": "K.-M. Tam, N. Walker, S. Kellar, M. Jarrell",
+			"venue": "arXiv:1911.01365",
+			"year": 2019,
+			"citations": 1,
+			"category": "Preprint",
+			"url": "https://arxiv.org/abs/1911.01365"
+		}
+	]
+}

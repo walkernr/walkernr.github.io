@@ -1,0 +1,138 @@
+<script lang="ts">
+	import ProjectCard from '#lib/components/ProjectCard.svelte';
+	import { getProjectTags, projects, type ProjectDomain } from '#lib/data/projects.js';
+	import { siteConfig } from '#lib/data/site.js';
+
+	type DomainFilter = 'all' | ProjectDomain;
+
+	let selectedDomain = $state<DomainFilter>('all');
+	let selectedTag = $state<string | null>(null);
+
+	const industryCount = projects.filter((p) => p.domain === 'industry').length;
+	const academicCount = projects.filter((p) => p.domain === 'academic').length;
+
+	const domainProjects = $derived(
+		selectedDomain === 'all'
+			? projects
+			: projects.filter((project) => project.domain === selectedDomain)
+	);
+
+	const availableTags = $derived(getProjectTags(domainProjects));
+
+	const filteredProjects = $derived(
+		selectedTag
+			? domainProjects.filter((project) => project.tags.includes(selectedTag!))
+			: domainProjects
+	);
+
+	function selectDomain(domain: DomainFilter) {
+		selectedDomain = domain;
+		selectedTag = null;
+	}
+
+	function toggleTag(tag: string) {
+		selectedTag = selectedTag === tag ? null : tag;
+	}
+</script>
+
+<svelte:head>
+	<title>Projects · {siteConfig.name}</title>
+	<meta
+		name="description"
+		content="AI/ML engineering systems, federal AI governance and technical capture, scientific NLP, and HPC computational physics research."
+	/>
+</svelte:head>
+
+<div class="space-y-8">
+	<header class="space-y-3">
+		<span
+			class="inline-flex items-center rounded-full bg-secondary-container px-3.5 py-1 text-xs font-semibold text-on-secondary-container"
+		>
+			Workstreams &amp; Research
+		</span>
+		<h1 class="text-3xl font-bold tracking-tight text-on-surface sm:text-4xl">Projects</h1>
+		<p class="max-w-2xl text-base leading-relaxed text-on-surface-variant">
+			Production agentic AI platforms, on-prem RAG and LLM post-training, tabular ML, federal AI
+			governance and capture, and published ML research across scientific NLP and HPC physics.
+		</p>
+	</header>
+
+	<!-- Domain Segmented Pill Control -->
+	<div class="space-y-3">
+		<div
+			class="inline-flex flex-wrap items-center gap-1 rounded-full border border-outline-variant/60 bg-surface-container-low p-1"
+			role="group"
+			aria-label="Filter projects by domain"
+		>
+			<button
+				type="button"
+				onclick={() => selectDomain('all')}
+				aria-pressed={selectedDomain === 'all'}
+				class="cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors {selectedDomain ===
+				'all'
+					? 'bg-primary text-on-primary'
+					: 'text-on-surface-variant hover:text-on-surface'}"
+			>
+				All ({projects.length})
+			</button>
+			<button
+				type="button"
+				onclick={() => selectDomain('industry')}
+				aria-pressed={selectedDomain === 'industry'}
+				class="cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors {selectedDomain ===
+				'industry'
+					? 'bg-primary text-on-primary'
+					: 'text-on-surface-variant hover:text-on-surface'}"
+			>
+				Industry &amp; Advisory ({industryCount})
+			</button>
+			<button
+				type="button"
+				onclick={() => selectDomain('academic')}
+				aria-pressed={selectedDomain === 'academic'}
+				class="cursor-pointer rounded-full px-4 py-1.5 text-xs font-semibold transition-colors {selectedDomain ===
+				'academic'
+					? 'bg-primary text-on-primary'
+					: 'text-on-surface-variant hover:text-on-surface'}"
+			>
+				Academic Research ({academicCount})
+			</button>
+		</div>
+
+		<!-- Material 3 Topic Filter Chips -->
+		<div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects by tag">
+			<button
+				type="button"
+				onclick={() => (selectedTag = null)}
+				aria-pressed={selectedTag === null}
+				class="cursor-pointer rounded-full px-3.5 py-1 text-xs font-semibold transition-colors duration-150 {selectedTag ===
+				null
+					? 'bg-secondary-container text-on-secondary-container'
+					: 'border border-outline-variant/70 bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface'}"
+			>
+				All topics
+			</button>
+
+			{#each availableTags as tag (tag)}
+				{@const active = selectedTag === tag}
+				<button
+					type="button"
+					onclick={() => toggleTag(tag)}
+					aria-pressed={active}
+					class="cursor-pointer rounded-full px-3.5 py-1 text-xs font-semibold transition-colors duration-150 {active
+						? 'bg-secondary-container text-on-secondary-container'
+						: 'border border-outline-variant/70 bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface'}"
+				>
+					{tag}
+				</button>
+			{/each}
+		</div>
+	</div>
+
+	<!-- Responsive Intrinsic Card Grid -->
+	<div class="grid grid-cols-1 gap-4 md:grid-cols-2">
+		{#each filteredProjects as project (project.id)}
+			<ProjectCard {project} />
+		{/each}
+	</div>
+</div>
