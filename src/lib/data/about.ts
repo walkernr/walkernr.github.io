@@ -34,6 +34,13 @@ export interface PersonalInterest {
 	icon: IconName;
 }
 
+export interface HonorItem {
+	title: string;
+	distinction?: string;
+	organization: string;
+	year: string;
+}
+
 /**
  * Content for the /about page, sourced from Nicholas Walker's background.
  */
@@ -123,6 +130,39 @@ export const aboutData = {
 			details: 'Minor in Computer Science'
 		}
 	] satisfies EducationItem[],
+	honors: {
+		competitions: [
+			{
+				title: 'William Lowell Putnam Mathematical Competition',
+				distinction: '20 pts (86th percentile)',
+				organization: 'Mathematical Association of America',
+				year: '2013'
+			},
+			{
+				title: 'University Physics Competition',
+				distinction: '2× Silver Medal',
+				organization: 'University Physics Competition',
+				year: '2013, 2014'
+			}
+		] satisfies HonorItem[],
+		awards: [
+			{
+				title: 'James D. Collins Award for Student Academic Excellence',
+				organization: 'Department of Physics, Saint Louis University',
+				year: '2015'
+			},
+			{
+				title: 'Drahmann Physics Award',
+				organization: 'Department of Physics, Saint Louis University',
+				year: '2015'
+			},
+			{
+				title: 'Excellence in Mathematics & Computer Science',
+				organization: 'Department of Mathematics & Computer Science, Saint Louis University',
+				year: '2012'
+			}
+		] satisfies HonorItem[]
+	},
 	domainGroups: [
 		{
 			title: 'AI & Machine Learning',

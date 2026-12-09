@@ -218,6 +218,64 @@
 		</div>
 	</section>
 
+	<!-- Honors & Competitions -->
+	<section aria-labelledby="honors-heading" class="cv-card space-y-4 print:space-y-2">
+		<h2
+			id="honors-heading"
+			class="inline-flex items-center gap-2 text-xl font-bold tracking-tight text-on-surface sm:text-2xl print:flex print:w-full print:border-b print:border-black/20 print:pb-1 print:text-base"
+		>
+			<Icon name="award" size={20} class="text-primary print:hidden" />
+			<span>Honors &amp; Competitions</span>
+		</h2>
+
+		<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 print:grid-cols-2 print:gap-4">
+			<div
+				class="rounded-3xl border border-outline-variant/50 bg-surface-container-low p-6 print:rounded-none print:border-0 print:bg-transparent print:p-0"
+			>
+				<h3 class="text-sm font-semibold text-primary print:text-xs">Competitions</h3>
+				<ul class="mt-4 space-y-4 print:mt-1.5 print:space-y-2">
+					{#each aboutData.honors.competitions as item (item.title)}
+						<li class="space-y-1">
+							<div class="flex flex-wrap items-baseline justify-between gap-2">
+								<p class="text-sm font-semibold text-on-surface print:text-xs">{item.title}</p>
+								<span class="font-mono text-xs text-on-surface-variant print:text-[10px]">
+									{item.year}
+								</span>
+							</div>
+							{#if item.distinction}
+								<span
+									class="inline-flex items-center rounded-full bg-primary-container px-2.5 py-0.5 font-mono text-[11px] font-semibold text-on-primary-container print:rounded print:border print:border-black/15 print:bg-transparent print:px-1.5 print:text-[10px] print:text-black"
+								>
+									{item.distinction}
+								</span>
+							{/if}
+							<p class="text-xs text-on-surface-variant print:text-[11px]">{item.organization}</p>
+						</li>
+					{/each}
+				</ul>
+			</div>
+
+			<div
+				class="rounded-3xl border border-outline-variant/50 bg-surface-container-low p-6 print:rounded-none print:border-0 print:bg-transparent print:p-0"
+			>
+				<h3 class="text-sm font-semibold text-primary print:text-xs">Academic Honors</h3>
+				<ul class="mt-4 space-y-3.5 print:mt-1.5 print:space-y-2">
+					{#each aboutData.honors.awards as item (item.title)}
+						<li class="space-y-0.5">
+							<div class="flex flex-wrap items-baseline justify-between gap-2">
+								<p class="text-sm font-semibold text-on-surface print:text-xs">{item.title}</p>
+								<span class="font-mono text-xs text-on-surface-variant print:text-[10px]">
+									{item.year}
+								</span>
+							</div>
+							<p class="text-xs text-on-surface-variant print:text-[11px]">{item.organization}</p>
+						</li>
+					{/each}
+				</ul>
+			</div>
+		</div>
+	</section>
+
 	<!-- Research Summary -->
 	<section aria-labelledby="research-summary-heading" class="cv-card space-y-4 print:space-y-2">
 		<div class="flex flex-wrap items-end justify-between gap-3">
