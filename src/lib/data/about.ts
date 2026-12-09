@@ -38,18 +38,17 @@ export interface PersonalInterest {
  * Content for the /about page, sourced from Nicholas Walker's background.
  */
 export const aboutData = {
-	headline:
-		'Lead AI/ML Engineer turning frontier machine learning into dependable production systems.',
+	headline: 'Lead AI/ML Engineer focused on applied AI systems and complex agentic orchestration.',
 	paragraphs: [
-		'I design, train, and lead small-to-mid-size engineering teams shipping full-stack AI/ML systems over enterprise-scale, multi-modal data—supporting userbases ranging from dozens of domain specialists to tens of thousands of enterprise users. My recent work spans multimodal agentic AI platforms (MCP, A2A, ADK, FastMCP), FastAPI microservices, audio and conversational assistants, on-premise RAG with Llama-2 SFT/DPO alignment, XGBoost forecasting, federal AI governance policy, and lead technical writing across BAAs, RFIs, and RFPs.',
-		'My applied ML engineering is anchored in deep scientific research. At Lawrence Berkeley National Laboratory, I built MatBERT for scientific NER and LLM structured information extraction pipelines (with 2,200+ citations across Nature Communications and Patterns), following a Physics PhD at Louisiana State University developing unsupervised and generative ML methods (PCA/t-SNE, VAEs, InfoCGAN, neural potentials) over large-scale HPC simulations.'
+		'I am an applications-focused AI/ML engineer who designs and leads small-to-mid-size teams shipping full-stack systems over enterprise-scale, multi-modal data—supporting userbases ranging from dozens of domain specialists to tens of thousands of enterprise users. My work centers on complex agentic orchestration, tool use, sandboxing, and delegation architectures (MCP, A2A, ADK, FastMCP), containerized FastAPI microservices, multimodal audio and conversational applications, federal AI governance policy, and lead technical writing across BAAs, RFIs, and RFPs.',
+		'While my primary interest is building applied agentic systems rather than bespoke model training, I bring deep hands-on modeling roots—having designed, built, and trained custom architectures for phase-transition physics during my PhD at Louisiana State University (PCA/t-SNE, VAEs, InfoCGAN, neural potentials over HPC simulations), built MatBERT and LLM structured information extraction pipelines at Berkeley Lab (2,200+ citations), and run Llama-2 SFT/DPO alignment at Meru. That foundation helps me know when agent orchestration and tooling solve the problem cleanly versus when a sensitive, domain-specific problem genuinely warrants custom training.'
 	],
 	now: {
 		updated: 'December 2026',
 		items: [
-			'Leading technical architecture for multimodal agentic AI platforms utilizing MCP, A2A, ADK, and FastMCP over enterprise-scale multimodal data.',
+			'Leading technical architecture for multimodal agentic AI platforms centered on complex orchestration, tool use, sandboxing, MCP, A2A, ADK, and FastMCP over enterprise-scale data.',
 			'Providing subject matter expertise, guidance, and policy for federal AI governance and enablement alongside lead technical writing for AI BAAs, RFIs, and RFPs.',
-			'Ramping up DIY robotics experiments combining Gemini Live (and supporting robotics packages), 3D-printed hardware, and accessible electronics.'
+			'Tinkering outside work with procedural 3D-printed casting forms, programmatic panoramic digiscoping, agentic coding workflow harnesses, and empirical market-structure studies.'
 		]
 	},
 	experience: [
@@ -59,7 +58,7 @@ export const aboutData = {
 			location: 'Arlington, VA',
 			period: 'Jan 2024 — Present',
 			highlights: [
-				'Technical lead guiding small-to-mid-size engineering teams delivering a multimodal agentic AI platform over enterprise-scale, multi-modal data for a large government agency—spanning AWS/GCP infrastructure, containerized FastAPI microservices, agentic delegation (ADK, FastMCP), information disclosure controls, and MCP/A2A integrations.',
+				'Technical lead guiding small-to-mid-size engineering teams delivering a multimodal agentic AI platform over enterprise-scale, multi-modal data for a large government agency—spanning complex agentic orchestration, tool use, sandboxing, delegation (ADK, FastMCP), information disclosure controls, AWS/GCP FastAPI microservices, and MCP/A2A integrations.',
 				'Technical lead for a specialized AI audio interview assistant (serving dozens of domain practitioners) and full-stack developer for an enterprise-wide AI chat assistant scaling to tens of thousands of agency users.',
 				'Technical lead and subject matter expert for AI modernization, client engagement, stakeholder communications, and guidance and policy materials supporting AI governance and enablement.',
 				'Lead technical writer and contributor across BAAs, RFIs, and RFPs focused on applied AI technologies, methodologies, and scientific applications.'
@@ -92,7 +91,7 @@ export const aboutData = {
 			location: 'Baton Rouge, LA',
 			period: 'Aug 2020 — Dec 2020',
 			highlights: [
-				'Trained an unsupervised convolutional InfoCGAN on 2D isotropic Ising model simulations for phase classification.',
+				'Designed, built, and trained an unsupervised convolutional InfoCGAN on 2D isotropic Ising model simulations for phase classification.',
 				'Modeled US COVID-19 propagation and evaluated the impact of mitigation measures and state reopening policies.'
 			]
 		},
@@ -103,7 +102,7 @@ export const aboutData = {
 			period: 'Aug 2015 — Aug 2020',
 			highlights: [
 				'Developed novel ML methods using PCA and t-SNE over large-scale HPC molecular dynamics simulations (LAMMPS, SLURM/PBS) to identify structural transitions and predict melting points of monatomic metals.',
-				'Applied variational autoencoders (VAEs) to HPC Monte Carlo simulations of 2D isotropic and anisotropic Ising models to extract crossover regions and critical points, alongside dense neural network interatomic potentials and neural solvers for small quantum clusters.',
+				'Designed, built, and trained custom variational autoencoders (VAEs) over HPC Monte Carlo simulations of 2D isotropic and anisotropic Ising models to extract crossover regions and critical points, alongside dense neural network interatomic potentials and neural solvers for small quantum clusters.',
 				'Conducted ab initio transport calculations for titanium-aluminum mixtures and finite-size scaling studies of molecular transitions, teaching physics courses and presenting at ICML 2019 and APS March Meetings.'
 			]
 		}
@@ -128,8 +127,8 @@ export const aboutData = {
 		{
 			title: 'AI & Machine Learning',
 			items: [
+				'Agentic AI & Orchestration',
 				'Artificial Intelligence',
-				'Agentic AI',
 				'Machine Learning',
 				'Deep Learning',
 				'Natural Language Processing',
@@ -164,11 +163,12 @@ export const aboutData = {
 	] satisfies SkillGroup[],
 	techStack: [
 		{
-			title: 'AI, Agents & ML Frameworks',
+			title: 'Agentic Orchestration & AI Stack',
 			items: [
 				'MCP & A2A',
 				'ADK',
 				'FastMCP',
+				'Tool Use & Sandboxing',
 				'PyTorch',
 				'TensorFlow',
 				'Hugging Face (Transformers, PEFT)',
@@ -240,22 +240,16 @@ export const aboutData = {
 				icon: 'wrench'
 			},
 			{
-				title: 'Computational Photography & Digiscoping',
+				title: 'Programmatic Digiscoping & Panoramas',
 				summary:
-					'Building programmatic photo-editing pipelines that overlay high-detail animated digiscopes onto wide panoramic compositions.',
+					'Building programmatic photo-editing pipelines that seamlessly composite high-detail animated digiscopes onto wide panoramic photography.',
 				icon: 'camera'
 			},
 			{
-				title: 'Independent AI, Tooling & Market Studies',
+				title: 'Software Craft & Empirical Market Studies',
 				summary:
-					'Tinkering with AI-driven word games, automated development workflow frameworks for agentic coding harnesses, and large empirical studies of mid-frequency market structure.',
+					'Exploring AI-driven word games, automated development workflow frameworks for agentic coding harnesses, and large empirical studies of mid-frequency market structure.',
 				icon: 'code'
-			},
-			{
-				title: 'Up Next: DIY Robotics',
-				summary:
-					'Getting into accessible robotics by combining Gemini Live (and supporting robotics packages) with 3D-printed hardware and inexpensive off-the-shelf electronics.',
-				icon: 'bot'
 			}
 		] satisfies PersonalInterest[]
 	}

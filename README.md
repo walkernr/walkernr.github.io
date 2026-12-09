@@ -53,7 +53,7 @@ Write standard Markdown here. Fenced code blocks get syntax highlighting and a c
 
 ```bash
 pnpm install
-pnpm dev          # Starts dev server on http://127.0.0.1:5173
+pnpm dev          # Starts dev server on http://127.0.0.1:5190
 ```
 
 Other useful commands:
@@ -62,7 +62,7 @@ Other useful commands:
 pnpm sync:scholar # Refresh citations, h-index, and i10-index from Google Scholar
 pnpm check        # Sync SvelteKit types and run TypeScript / Svelte checks
 pnpm build        # Build static output to build/
-pnpm preview      # Preview production build on http://127.0.0.1:4173
+pnpm preview      # Preview production build on http://127.0.0.1:4190
 pnpm format       # Format all files with Prettier
 ```
 

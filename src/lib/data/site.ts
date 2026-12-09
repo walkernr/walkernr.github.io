@@ -30,27 +30,26 @@ export const siteConfig = {
 	role: 'Lead AI/ML Engineer · PhD in Physics',
 	location: 'San Francisco Bay Area',
 	status: 'Lead AI/ML Engineer · PhD in Physics',
-	tagline:
-		'Architecting production AI/ML systems—from multimodal agentic platforms to LLM extraction and alignment.',
+	tagline: 'Architecting complex agentic AI systems.',
 	intro:
-		'I am a Lead AI/ML Engineer with a PhD in Physics. I design and ship full-stack machine learning systems—spanning multimodal agentic workflows (MCP, A2A, ADK, FastMCP), on-premise and cloud RAG, LLM post-training (SFT/DPO) and structured information extraction, and federal AI governance—backed by deep research experience in deep learning, scientific NLP, and HPC simulation.',
+		'I am an applications-focused Lead AI/ML Engineer with a PhD in Physics. I design and ship full-stack agentic systems—multi-agent orchestration, tool use, sandboxing, MCP & A2A protocols, and multimodal enterprise applications—grounded in hands-on research roots building and training custom ML models when specialized domain problems genuinely warrant it.',
 	corePillars: [
 		{
-			title: 'Agentic & Multimodal AI',
+			title: 'Agentic Orchestration & Tool Use',
 			summary:
-				'Leading multimodal agentic platforms (MCP, A2A, ADK, FastMCP), FastAPI microservices, audio/chat assistants, and full-stack cloud systems on AWS & GCP.',
+				'Complex multi-agent workflows, delegation protocols (MCP, A2A, ADK, FastMCP), tool-driven retrieval and execution, sandboxing, and information disclosure controls.',
 			icon: 'layers'
 		},
 		{
-			title: 'LLMs, RAG & Post-Training',
+			title: 'Applied AI & Full-Stack Systems',
 			summary:
-				'On-premise and cloud RAG, SFT/DPO alignment with PyTorch and Hugging Face (Transformers, PEFT), structured information extraction, and domain-specific NER (MatBERT).',
+				'Multimodal audio and conversational applications, structured information extraction, containerized FastAPI microservices, and enterprise cloud infrastructure on AWS & GCP.',
 			icon: 'cpu'
 		},
 		{
-			title: 'Applied ML, Scientific AI & Policy',
+			title: 'AI Governance & Deep ML Roots',
 			summary:
-				'Representation learning & generative ML (VAEs, InfoCGAN, PCA/t-SNE), XGBoost forecasting, HPC physics simulations, and federal AI governance & capture.',
+				'Federal AI governance, policy, and technical capture—backed by a Physics PhD, HPC simulation, and custom model design (VAEs, InfoCGAN, MatBERT, DPO/PEFT) when problems call for it.',
 			icon: 'compass'
 		}
 	] satisfies CorePillar[],

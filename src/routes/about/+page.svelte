@@ -366,7 +366,7 @@
 			</p>
 		</div>
 
-		<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+		<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
 			{#each aboutData.beyondWork.items as item (item.title)}
 				<article class="rounded-3xl border border-outline-variant/50 bg-surface-container-low p-6">
 					<span

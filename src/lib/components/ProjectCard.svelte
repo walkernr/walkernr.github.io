@@ -1,12 +1,13 @@
 <script lang="ts">
 	import Icon from '#lib/components/Icon.svelte';
-	import type { Project } from '#lib/data/projects.js';
+	import type { Project, ProjectTag } from '#lib/data/projects.js';
 
 	interface Props {
 		project: Project;
+		activeTag?: ProjectTag | null;
 	}
 
-	let { project }: Props = $props();
+	let { project, activeTag = null }: Props = $props();
 
 	function statusClasses(status: Project['status']): string {
 		switch (status) {
@@ -54,7 +55,10 @@
 		<ul class="flex flex-wrap gap-1.5" aria-label="Project tags">
 			{#each project.tags as tag (tag)}
 				<li
-					class="rounded-full bg-surface-container-high px-2.5 py-0.5 font-mono text-[11px] font-medium text-on-surface-variant"
+					class="rounded-full px-2.5 py-0.5 font-mono text-[11px] font-medium transition-colors {activeTag ===
+					tag
+						? 'bg-secondary-container text-on-secondary-container'
+						: 'bg-surface-container-high text-on-surface-variant'}"
 				>
 					{tag}
 				</li>

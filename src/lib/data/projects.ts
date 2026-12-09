@@ -1,6 +1,26 @@
 export type ProjectStatus = 'Active' | 'Shipped' | 'Research' | 'Advisory';
 export type ProjectDomain = 'industry' | 'academic';
 
+/**
+ * Controlled project tag taxonomy ordered from current AI/engineering focus
+ * through ML methods and multidisciplinary scientific domains.
+ */
+export const PROJECT_TAGS = [
+	'Agentic & Multimodal AI',
+	'Full-Stack & Cloud',
+	'LLMs & NLP',
+	'Information Extraction',
+	'AI Governance & Strategy',
+	'Deep & Unsupervised ML',
+	'HPC & Simulation',
+	'Condensed Matter Physics',
+	'Materials Science & Chemistry',
+	'Statistical & Predictive ML',
+	'Epidemiology'
+] as const;
+
+export type ProjectTag = (typeof PROJECT_TAGS)[number];
+
 export interface ProjectLink {
 	label: string;
 	url: string;
@@ -15,7 +35,7 @@ export interface Project {
 	summary: string;
 	year: string;
 	status: ProjectStatus;
-	tags: string[];
+	tags: ProjectTag[];
 	featured?: boolean;
 	links?: ProjectLink[];
 }
@@ -32,10 +52,10 @@ export const projects: Project[] = [
 		context: 'Booz Allen Hamilton · Large Federal Agency',
 		domain: 'industry',
 		summary:
-			'Technical lead guiding a small-to-mid-size engineering team building a multimodal agentic AI platform over enterprise-scale, multi-modal agency data—architecting AWS/GCP infrastructure, containerized FastAPI microservices, agentic delegation workflows (ADK, FastMCP), information disclosure controls, and MCP/A2A integrations.',
+			'Technical lead guiding a small-to-mid-size engineering team building a multimodal agentic AI platform over enterprise-scale, multi-modal agency data—architecting complex agentic orchestration, tool use, sandboxing, delegation workflows (ADK, FastMCP), information disclosure controls, containerized FastAPI microservices on AWS/GCP, and MCP/A2A integrations.',
 		year: '2024–Present',
 		status: 'Active',
-		tags: ['Agentic AI', 'MCP & A2A', 'ADK & FastMCP', 'FastAPI'],
+		tags: ['Agentic & Multimodal AI', 'Full-Stack & Cloud'],
 		featured: true
 	},
 	{
@@ -47,8 +67,8 @@ export const projects: Project[] = [
 			'Technical lead for a specialized multimodal AI audio interview assistant serving dozens of domain practitioners at a large federal agency, supporting structured capture, analysis, and review over multi-modal enterprise records.',
 		year: '2024–Present',
 		status: 'Shipped',
-		tags: ['Multimodal AI', 'Audio', 'Applied ML'],
-		featured: false
+		tags: ['Agentic & Multimodal AI', 'Full-Stack & Cloud'],
+		featured: true
 	},
 	{
 		id: 'enterprise-ai-chatbot',
@@ -59,7 +79,7 @@ export const projects: Project[] = [
 			'Full-stack developer for an enterprise-wide conversational AI assistant scaling up to tens of thousands of users at a large government agency, delivering secure, grounded access to enterprise-scale knowledge across daily operational workflows.',
 		year: '2024–Present',
 		status: 'Shipped',
-		tags: ['LLMs', 'Conversational AI', 'Full-Stack'],
+		tags: ['LLMs & NLP', 'Full-Stack & Cloud'],
 		featured: false
 	},
 	{
@@ -71,7 +91,7 @@ export const projects: Project[] = [
 			'Technical lead and subject matter expert driving AI modernization, proof-of-concept prototyping, client engagement and stakeholder communications, and authoritative guidance and policy frameworks for responsible AI governance and enablement.',
 		year: '2024–Present',
 		status: 'Advisory',
-		tags: ['AI Governance', 'AI Policy', 'Modernization'],
+		tags: ['AI Governance & Strategy'],
 		featured: false
 	},
 	{
@@ -83,7 +103,7 @@ export const projects: Project[] = [
 			'Lead technical writer across Broad Agency Announcements (BAAs), Requests for Information (RFIs), and Requests for Proposals (RFPs), authoring applied AI architectures and scientific ML approaches across diverse federal mission contexts.',
 		year: '2024–Present',
 		status: 'Advisory',
-		tags: ['Technical Writing', 'AI Strategy', 'Federal AI'],
+		tags: ['AI Governance & Strategy'],
 		featured: false
 	},
 	{
@@ -95,8 +115,8 @@ export const projects: Project[] = [
 			'Built a fully on-premise retrieval-augmented generation (RAG) stack and a one-shot information extraction pipeline with a novel sampling mechanism, performing SFT and DPO alignment training with PyTorch and Hugging Face PEFT adapters on Llama-2 for RAG answer synthesis.',
 		year: '2023',
 		status: 'Shipped',
-		tags: ['LLMs', 'On-Prem RAG', 'DPO & PEFT', 'PyTorch'],
-		featured: true
+		tags: ['LLMs & NLP', 'Information Extraction'],
+		featured: false
 	},
 	{
 		id: 'meru-travel-fintech-pricing',
@@ -107,7 +127,7 @@ export const projects: Project[] = [
 			'Built airfare data collection, parsing, and feature pipelines in Python (NumPy, SciPy) and trained XGBoost pricing models to predict airline fares powering flight cost insurance and virtual interlining fintech products.',
 		year: '2023',
 		status: 'Shipped',
-		tags: ['XGBoost', 'Fintech', 'Tabular ML'],
+		tags: ['Statistical & Predictive ML'],
 		featured: false
 	},
 
@@ -121,7 +141,7 @@ export const projects: Project[] = [
 			'Built fine-tuned (SFT) and few-shot GPT-3/3.5/4 structured information extraction pipelines translating unstructured materials science and chemistry literature into structured synthesis records, including complete seed-mediated gold nanorod growth procedures.',
 		year: '2022–2024',
 		status: 'Research',
-		tags: ['LLMs', 'Structured Information Extraction', 'Materials Informatics'],
+		tags: ['LLMs & NLP', 'Information Extraction', 'Materials Science & Chemistry'],
 		featured: true,
 		links: [
 			{
@@ -145,7 +165,12 @@ export const projects: Project[] = [
 			'Trained custom domain-specific BERT models with PyTorch and Hugging Face Transformers on materials science and chemistry literature for Named Entity Recognition (NER), quantified domain pre-training gains, and built an abstract-conditioned title recommendation model.',
 		year: '2021–2022',
 		status: 'Research',
-		tags: ['MatBERT', 'Scientific NER', 'Hugging Face'],
+		tags: [
+			'LLMs & NLP',
+			'Information Extraction',
+			'Deep & Unsupervised ML',
+			'Materials Science & Chemistry'
+		],
 		featured: false,
 		links: [
 			{
@@ -169,7 +194,12 @@ export const projects: Project[] = [
 			'Developed novel unsupervised ML pipelines using PCA and t-SNE over large-scale HPC molecular dynamics simulations (LAMMPS, SLURM/PBS) to detect structural solid-liquid transitions and predict melting points of monatomic metals without hand-crafted order parameters.',
 		year: '2016–2020',
 		status: 'Research',
-		tags: ['Computational Physics', 'HPC & Simulation', 'PCA & t-SNE'],
+		tags: [
+			'Deep & Unsupervised ML',
+			'HPC & Simulation',
+			'Condensed Matter Physics',
+			'Materials Science & Chemistry'
+		],
 		featured: true,
 		links: [
 			{
@@ -185,10 +215,10 @@ export const projects: Project[] = [
 		context: 'Louisiana State University',
 		domain: 'academic',
 		summary:
-			'Applied variational autoencoders (VAEs) to HPC Monte Carlo simulations of 2D isotropic and anisotropic Ising models to extract phase crossover regions and pinpoint critical points without predefined analytical order parameters.',
+			'Designed, built, and trained custom variational autoencoders (VAEs) over HPC Monte Carlo simulations of 2D isotropic and anisotropic Ising models to extract phase crossover regions and pinpoint critical points without predefined analytical order parameters.',
 		year: '2019–2023',
 		status: 'Research',
-		tags: ['Representation Learning', 'HPC & Simulation', 'VAEs'],
+		tags: ['Deep & Unsupervised ML', 'HPC & Simulation', 'Condensed Matter Physics'],
 		featured: false,
 		links: [
 			{
@@ -214,10 +244,10 @@ export const projects: Project[] = [
 		context: 'Louisiana State University',
 		domain: 'academic',
 		summary:
-			'Trained an unsupervised convolutional InfoCGAN conditioned on physical simulation parameters to classify 2D square Ising spin configurations and recover latent thermodynamic structure.',
+			'Designed, built, and trained an unsupervised convolutional InfoCGAN conditioned on physical simulation parameters to classify 2D square Ising spin configurations and recover latent thermodynamic structure.',
 		year: '2020–2021',
 		status: 'Research',
-		tags: ['Representation Learning', 'HPC & Simulation', 'InfoCGAN'],
+		tags: ['Deep & Unsupervised ML', 'HPC & Simulation', 'Condensed Matter Physics'],
 		featured: false,
 		links: [
 			{
@@ -236,7 +266,12 @@ export const projects: Project[] = [
 			'Modeled interatomic potentials using dense neural network representations for atomistic simulations and developed neural network solvers for small quantum clusters in condensed matter systems.',
 		year: '2019–2022',
 		status: 'Research',
-		tags: ['Computational Physics', 'HPC & Simulation', 'Deep Learning'],
+		tags: [
+			'Deep & Unsupervised ML',
+			'HPC & Simulation',
+			'Condensed Matter Physics',
+			'Materials Science & Chemistry'
+		],
 		featured: false,
 		links: [
 			{
@@ -260,7 +295,7 @@ export const projects: Project[] = [
 			'Modeled US COVID-19 spread across hard-hit states and Louisiana using statistical and numerical methods, quantifying the impact of stay-at-home mitigation measures and evaluating the mortality effects of state reopening timelines.',
 		year: '2020–2022',
 		status: 'Research',
-		tags: ['Statistical Modeling', 'Numerical Analysis', 'Policy Analysis'],
+		tags: ['Statistical & Predictive ML', 'Epidemiology'],
 		featured: false,
 		links: [
 			{
@@ -286,12 +321,18 @@ export function getFeaturedProjects(): Project[] {
 	return projects.filter((project) => project.featured);
 }
 
-export function getProjectTags(list: Project[] = projects): string[] {
-	const set = new Set<string>();
+export function getProjectTagCounts(
+	list: Project[] = projects
+): Array<{ tag: ProjectTag; count: number }> {
+	const counts = new Map<ProjectTag, number>();
 	for (const project of list) {
 		for (const tag of project.tags) {
-			set.add(tag);
+			counts.set(tag, (counts.get(tag) ?? 0) + 1);
 		}
 	}
-	return Array.from(set).sort((a, b) => a.localeCompare(b));
+
+	return PROJECT_TAGS.filter((tag) => counts.has(tag)).map((tag) => ({
+		tag,
+		count: counts.get(tag) ?? 0
+	}));
 }

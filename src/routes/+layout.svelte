@@ -34,7 +34,7 @@
 	<meta property="og:image:height" content="630" />
 	<meta
 		property="og:image:alt"
-		content="{siteConfig.name} — {siteConfig.role} (Multimodal Agentic AI, Applied LLMs, Scientific NLP & HPC Physics)"
+		content="{siteConfig.name} — {siteConfig.role} (Agentic Orchestration & Tool Use, Applied AI, Scientific ML & HPC Physics)"
 	/>
 	<meta name="twitter:card" content="summary_large_image" />
 	<meta name="twitter:image" content={ogImageUrl} />

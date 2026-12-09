@@ -1,12 +1,17 @@
 <script lang="ts">
 	import ProjectCard from '#lib/components/ProjectCard.svelte';
-	import { getProjectTags, projects, type ProjectDomain } from '#lib/data/projects.js';
+	import {
+		getProjectTagCounts,
+		projects,
+		type ProjectDomain,
+		type ProjectTag
+	} from '#lib/data/projects.js';
 	import { siteConfig } from '#lib/data/site.js';
 
 	type DomainFilter = 'all' | ProjectDomain;
 
 	let selectedDomain = $state<DomainFilter>('all');
-	let selectedTag = $state<string | null>(null);
+	let selectedTag = $state<ProjectTag | null>(null);
 
 	const industryCount = projects.filter((p) => p.domain === 'industry').length;
 	const academicCount = projects.filter((p) => p.domain === 'academic').length;
@@ -17,7 +22,7 @@
 			: projects.filter((project) => project.domain === selectedDomain)
 	);
 
-	const availableTags = $derived(getProjectTags(domainProjects));
+	const availableTags = $derived(getProjectTagCounts(domainProjects));
 
 	const filteredProjects = $derived(
 		selectedTag
@@ -30,7 +35,7 @@
 		selectedTag = null;
 	}
 
-	function toggleTag(tag: string) {
+	function toggleTag(tag: ProjectTag) {
 		selectedTag = selectedTag === tag ? null : tag;
 	}
 </script>
@@ -39,7 +44,7 @@
 	<title>Projects · {siteConfig.name}</title>
 	<meta
 		name="description"
-		content="AI/ML engineering systems, federal AI governance and technical capture, scientific NLP, and HPC computational physics research."
+		content="Complex agentic AI platforms, tool-use architectures, multimodal applications, federal AI governance and technical capture, and published ML research across scientific NLP and HPC physics."
 	/>
 </svelte:head>
 
@@ -52,8 +57,9 @@
 		</span>
 		<h1 class="text-3xl font-bold tracking-tight text-on-surface sm:text-4xl">Projects</h1>
 		<p class="max-w-2xl text-base leading-relaxed text-on-surface-variant">
-			Production agentic AI platforms, on-prem RAG and LLM post-training, tabular ML, federal AI
-			governance and capture, and published ML research across scientific NLP and HPC physics.
+			Complex agentic AI platforms, tool-use and sandboxing architectures, multimodal applications,
+			federal AI governance and capture, and published ML research across scientific NLP and HPC
+			physics.
 		</p>
 	</header>
 
@@ -99,7 +105,7 @@
 			</button>
 		</div>
 
-		<!-- Material 3 Topic Filter Chips -->
+		<!-- Material 3 Topic Filter Chips (controlled 8-tag taxonomy, ordered by focus) -->
 		<div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects by tag">
 			<button
 				type="button"
@@ -113,7 +119,7 @@
 				All topics
 			</button>
 
-			{#each availableTags as tag (tag)}
+			{#each availableTags as { tag, count } (tag)}
 				{@const active = selectedTag === tag}
 				<button
 					type="button"
@@ -123,7 +129,7 @@
 						? 'bg-secondary-container text-on-secondary-container'
 						: 'border border-outline-variant/70 bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface'}"
 				>
-					{tag}
+					{tag} ({count})
 				</button>
 			{/each}
 		</div>
@@ -132,7 +138,7 @@
 	<!-- Responsive Intrinsic Card Grid -->
 	<div class="grid grid-cols-1 gap-4 md:grid-cols-2">
 		{#each filteredProjects as project (project.id)}
-			<ProjectCard {project} />
+			<ProjectCard {project} activeTag={selectedTag} />
 		{/each}
 	</div>
 </div>

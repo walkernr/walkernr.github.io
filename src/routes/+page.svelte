@@ -120,8 +120,8 @@
 					Selected AI/ML work
 				</h2>
 				<p class="mt-1 text-sm text-on-surface-variant">
-					Production agentic platforms, on-prem RAG &amp; DPO alignment, structured information
-					extraction, and unsupervised ML research.
+					Complex agentic orchestration and multimodal applications, structured information
+					extraction, and applied ML research.
 				</p>
 			</div>
 
@@ -217,8 +217,8 @@
 				Want to connect or collaborate?
 			</h2>
 			<p class="text-sm leading-relaxed text-on-primary-container/85">
-				Always glad to talk about agentic AI architectures, LLM post-training and RAG, applied
-				machine learning, or federal AI leadership.
+				Always glad to talk about agentic orchestration, tool use and sandboxing, applied AI
+				architecture, or federal AI leadership.
 			</p>
 		</div>
 
