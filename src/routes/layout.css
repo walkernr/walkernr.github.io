@@ -625,29 +625,70 @@
    Print-Friendly CV Styles (clean black-on-white regardless of active theme)
    ============================================================================ */
 
-@media print {
-	@page {
-		margin: 0.55in;
-	}
+@page {
+	margin: 0.55in;
+}
 
+@media print {
 	:root,
-	:root[data-theme='dark'],
-	:root[data-palette] {
-		--md-surface: #ffffff;
-		--md-surface-container-lowest: #ffffff;
-		--md-surface-container-low: #ffffff;
-		--md-surface-container: #ffffff;
-		--md-surface-container-high: #f4f4f4;
-		--md-on-surface: #111111;
-		--md-on-surface-variant: #333333;
-		--md-primary: #6d1b3f;
-		--md-outline-variant: #cccccc;
+	html,
+	html[data-theme],
+	html[data-palette],
+	html[data-theme][data-palette] {
+		color-scheme: light !important;
+		--md-surface: #ffffff !important;
+		--md-surface-container-lowest: #ffffff !important;
+		--md-surface-container-low: #ffffff !important;
+		--md-surface-container: #ffffff !important;
+		--md-surface-container-high: #f4f4f4 !important;
+		--md-surface-container-highest: #ebebeb !important;
+		--md-on-surface: #111111 !important;
+		--md-on-surface-variant: #2b2b2b !important;
+		--md-outline: #555555 !important;
+		--md-outline-variant: #b8b8b8 !important;
+		--md-primary: #6d1b3f !important;
+		--md-on-primary: #ffffff !important;
+		--md-primary-container: #f4e6ec !important;
+		--md-on-primary-container: #2b0718 !important;
+		--md-secondary: #4a3540 !important;
+		--md-secondary-container: #f0e8ec !important;
+		--md-on-secondary-container: #1f1318 !important;
 	}
 
 	html,
 	body {
 		background: #ffffff !important;
 		color: #111111 !important;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+
+	.cv-document,
+	.cv-document .text-on-surface {
+		color: #111111 !important;
+	}
+
+	.cv-document .text-on-surface-variant {
+		color: #2b2b2b !important;
+	}
+
+	.cv-document .text-primary {
+		color: #6d1b3f !important;
+	}
+
+	.cv-document .cv-bullet {
+		width: auto !important;
+		height: auto !important;
+		margin-top: 0 !important;
+		border-radius: 0 !important;
+		background-color: transparent !important;
+	}
+
+	.cv-document .cv-bullet::before {
+		content: '•';
+		color: #6d1b3f !important;
+		font-weight: 700;
+		line-height: 1.4;
 	}
 
 	.cv-card {

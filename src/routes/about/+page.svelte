@@ -166,7 +166,7 @@
 						{#each item.highlights as point (point)}
 							<li class="flex items-start gap-2.5">
 								<span
-									class="mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-primary print:mt-1.5"
+									class="cv-bullet mt-2 inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
 									aria-hidden="true"
 								></span>
 								<span>{point}</span>
@@ -235,16 +235,22 @@
 				<h3 class="text-sm font-semibold text-primary print:text-xs">Competitions</h3>
 				<ul class="mt-4 space-y-4 print:mt-1.5 print:space-y-2">
 					{#each aboutData.honors.competitions as item (item.title)}
-						<li class="space-y-1">
-							<div class="flex flex-wrap items-baseline justify-between gap-2">
-								<p class="text-sm font-semibold text-on-surface print:text-xs">{item.title}</p>
-								<span class="font-mono text-xs text-on-surface-variant print:text-[10px]">
+						<li class="space-y-1.5">
+							<div class="flex items-start justify-between gap-4">
+								<p
+									class="min-w-0 flex-1 text-sm leading-snug font-semibold text-on-surface print:text-xs"
+								>
+									{item.title}
+								</p>
+								<span
+									class="shrink-0 pt-0.5 text-right font-mono text-xs text-on-surface-variant print:text-[10px]"
+								>
 									{item.year}
 								</span>
 							</div>
 							{#if item.distinction}
 								<span
-									class="inline-flex items-center rounded-full bg-primary-container px-2.5 py-0.5 font-mono text-[11px] font-semibold text-on-primary-container print:rounded print:border print:border-black/15 print:bg-transparent print:px-1.5 print:text-[10px] print:text-black"
+									class="inline-flex items-center rounded-full bg-primary-container px-2.5 py-0.5 font-mono text-[11px] font-semibold text-on-primary-container print:rounded print:border print:border-neutral-400 print:bg-transparent print:px-1.5 print:text-[10px] print:text-black"
 								>
 									{item.distinction}
 								</span>
@@ -261,10 +267,16 @@
 				<h3 class="text-sm font-semibold text-primary print:text-xs">Academic Honors</h3>
 				<ul class="mt-4 space-y-3.5 print:mt-1.5 print:space-y-2">
 					{#each aboutData.honors.awards as item (item.title)}
-						<li class="space-y-0.5">
-							<div class="flex flex-wrap items-baseline justify-between gap-2">
-								<p class="text-sm font-semibold text-on-surface print:text-xs">{item.title}</p>
-								<span class="font-mono text-xs text-on-surface-variant print:text-[10px]">
+						<li class="space-y-1">
+							<div class="flex items-start justify-between gap-4">
+								<p
+									class="min-w-0 flex-1 text-sm leading-snug font-semibold text-on-surface print:text-xs"
+								>
+									{item.title}
+								</p>
+								<span
+									class="shrink-0 pt-0.5 text-right font-mono text-xs text-on-surface-variant print:text-[10px]"
+								>
 									{item.year}
 								</span>
 							</div>
@@ -276,29 +288,29 @@
 		</div>
 	</section>
 
-	<!-- Research Summary -->
+	<!-- Research Impact (paired with full bibliography on /writing) -->
 	<section aria-labelledby="research-summary-heading" class="cv-card space-y-4 print:space-y-2">
-		<div class="flex flex-wrap items-end justify-between gap-3">
-			<div class="print:w-full">
+		<div class="flex flex-wrap items-end justify-between gap-3 print:block">
+			<div>
 				<h2
 					id="research-summary-heading"
 					class="inline-flex items-center gap-2 text-xl font-bold tracking-tight text-on-surface sm:text-2xl print:flex print:w-full print:border-b print:border-black/20 print:pb-1 print:text-base"
 				>
 					<Icon name="file-text" size={20} class="text-primary print:hidden" />
-					<span>Research record</span>
+					<span>Research Impact</span>
 				</h2>
 				<p class="mt-1 text-sm text-on-surface-variant print:text-xs">
-					PhD dissertation, {papers.length} papers &amp; {conferenceTalks.length} conference presentations
-					(ICML &amp; APS March Meetings).
+					PhD dissertation · {papers.length} papers · {conferenceTalks.length} conference presentations
+					(ICML &amp; APS)
 				</p>
 			</div>
 
 			<a
 				href="/writing"
-				class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition-colors hover:bg-surface-container print:hidden"
+				class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-secondary-container px-4 py-2 text-xs font-semibold text-on-secondary-container transition-opacity hover:opacity-90 print:hidden"
 			>
-				<span>Browse full list</span>
-				<Icon name="arrow-right" size={15} />
+				<span>Browse full research</span>
+				<Icon name="arrow-right" size={14} />
 			</a>
 		</div>
 
@@ -328,7 +340,7 @@
 					<ul class="mt-3.5 flex flex-wrap gap-1.5 print:mt-1 print:gap-1">
 						{#each group.items as item (item)}
 							<li
-								class="rounded-full bg-surface-container-high px-3 py-1 text-xs font-medium text-on-surface print:rounded print:border print:border-black/15 print:bg-transparent print:px-1.5 print:py-0.5 print:text-[10px]"
+								class="rounded-full bg-surface-container-high px-3 py-1 text-xs font-medium text-on-surface print:rounded print:border print:border-neutral-400 print:bg-transparent print:px-1.5 print:py-0.5 print:text-[10px]"
 							>
 								{item}
 							</li>
@@ -362,7 +374,7 @@
 					<ul class="mt-4 flex flex-wrap gap-1.5 print:mt-1 print:gap-1">
 						{#each group.items as item (item)}
 							<li
-								class="rounded-full bg-surface-container-high px-3 py-1 font-mono text-xs font-medium text-on-surface-variant print:rounded print:border print:border-black/15 print:bg-transparent print:px-1.5 print:py-0.5 print:text-[10px]"
+								class="rounded-full bg-surface-container-high px-3 py-1 font-mono text-xs font-medium text-on-surface-variant print:rounded print:border print:border-neutral-400 print:bg-transparent print:px-1.5 print:py-0.5 print:text-[10px]"
 							>
 								{item}
 							</li>

@@ -152,8 +152,7 @@
 					Research &amp; publications
 				</h2>
 				<p class="mt-1 text-sm text-on-surface-variant">
-					Peer-reviewed ML research in scientific LLMs, MatBERT/NER, and unsupervised learning for
-					physical systems.
+					Peer-reviewed ML research across scientific LLMs, MatBERT/NER, and unsupervised physics.
 				</p>
 			</div>
 
@@ -166,7 +165,7 @@
 			</a>
 		</div>
 
-		<ScholarMetrics compact />
+		<ScholarMetrics />
 
 		<div class="space-y-3">
 			{#each data.topPublications as paper (paper.id)}
@@ -217,8 +216,8 @@
 				Want to connect or collaborate?
 			</h2>
 			<p class="text-sm leading-relaxed text-on-primary-container/85">
-				Always glad to talk about agentic orchestration, tool use and sandboxing, applied AI
-				architecture, or federal AI leadership.
+				Always glad to talk about applied AI, agentic systems, technical leadership, or scientific
+				computing.
 			</p>
 		</div>
 

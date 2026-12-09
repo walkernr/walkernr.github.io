@@ -32,24 +32,24 @@ export const siteConfig = {
 	status: 'Lead AI/ML Engineer · PhD in Physics',
 	tagline: 'Architecting complex agentic AI systems.',
 	intro:
-		'I am an applications-focused Lead AI/ML Engineer with a PhD in Physics. I design and ship full-stack agentic systems—multi-agent orchestration, tool use, sandboxing, MCP & A2A protocols, and multimodal enterprise applications—grounded in hands-on research roots building and training custom ML models when specialized domain problems genuinely warrant it.',
+		"I'm a Lead AI/ML Engineer with a PhD in Physics, focused on turning frontier AI into reliable software. My work centers on agentic orchestration, tool use, and full-stack multimodal applications—informed by a research background in scientific machine learning, NLP, and high-performance computing.",
 	corePillars: [
 		{
-			title: 'Agentic Orchestration & Tool Use',
+			title: 'Agentic Systems & Tool Use',
 			summary:
-				'Complex multi-agent workflows, delegation protocols (MCP, A2A, ADK, FastMCP), tool-driven retrieval and execution, sandboxing, and information disclosure controls.',
+				'Multi-agent orchestration, tool-driven workflows, delegation, and protocol integrations (MCP, A2A, ADK) built for production reliability.',
 			icon: 'layers'
 		},
 		{
-			title: 'Applied AI & Full-Stack Systems',
+			title: 'Applied AI & Full-Stack Engineering',
 			summary:
-				'Multimodal audio and conversational applications, structured information extraction, containerized FastAPI microservices, and enterprise cloud infrastructure on AWS & GCP.',
+				'Multimodal audio and conversational applications, structured information extraction, and containerized cloud services on AWS and GCP.',
 			icon: 'cpu'
 		},
 		{
-			title: 'AI Governance & Deep ML Roots',
+			title: 'Scientific ML & Technical Leadership',
 			summary:
-				'Federal AI governance, policy, and technical capture—backed by a Physics PhD, HPC simulation, and custom model design (VAEs, InfoCGAN, MatBERT, DPO/PEFT) when problems call for it.',
+				'PhD-level depth in computational physics, HPC, and custom modeling—paired with AI governance, technical strategy, and client leadership.',
 			icon: 'compass'
 		}
 	] satisfies CorePillar[],

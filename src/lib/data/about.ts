@@ -45,17 +45,17 @@ export interface HonorItem {
  * Content for the /about page, sourced from Nicholas Walker's background.
  */
 export const aboutData = {
-	headline: 'Lead AI/ML Engineer focused on applied AI systems and complex agentic orchestration.',
+	headline: 'Lead AI/ML Engineer building applied agentic systems and full-stack AI software.',
 	paragraphs: [
-		'I am an applications-focused AI/ML engineer who designs and leads small-to-mid-size teams shipping full-stack systems over enterprise-scale, multi-modal data—supporting userbases ranging from dozens of domain specialists to tens of thousands of enterprise users. My work centers on complex agentic orchestration, tool use, sandboxing, and delegation architectures (MCP, A2A, ADK, FastMCP), containerized FastAPI microservices, multimodal audio and conversational applications, federal AI governance policy, and lead technical writing across BAAs, RFIs, and RFPs.',
-		'While my primary interest is building applied agentic systems rather than bespoke model training, I bring deep hands-on modeling roots—having designed, built, and trained custom architectures for phase-transition physics during my PhD at Louisiana State University (PCA/t-SNE, VAEs, InfoCGAN, neural potentials over HPC simulations), built MatBERT and LLM structured information extraction pipelines at Berkeley Lab (2,200+ citations), and run Llama-2 SFT/DPO alignment at Meru. That foundation helps me know when agent orchestration and tooling solve the problem cleanly versus when a sensitive, domain-specific problem genuinely warrants custom training.'
+		'I lead engineering teams building applied AI software—primarily multimodal agentic platforms, tool-use workflows, and full-stack cloud applications supporting everyone from small specialist groups to enterprise-wide userbases. Alongside hands-on architecture, I advise on federal AI governance and enablement and lead technical writing across proposals and research solicitations.',
+		'Before moving into applied AI engineering, I trained as a computational physicist and ML researcher—earning my PhD at Louisiana State University using unsupervised learning and HPC simulations to study phase transitions, building scientific NLP and LLM extraction pipelines at Berkeley Lab, and working on on-premise LLM alignment and predictive modeling at Meru. That path from physics and custom model development to production agentic systems shapes how I approach hard engineering problems today.'
 	],
 	now: {
 		updated: 'December 2026',
 		items: [
-			'Leading technical architecture for multimodal agentic AI platforms centered on complex orchestration, tool use, sandboxing, MCP, A2A, ADK, and FastMCP over enterprise-scale data.',
-			'Providing subject matter expertise, guidance, and policy for federal AI governance and enablement alongside lead technical writing for AI BAAs, RFIs, and RFPs.',
-			'Tinkering outside work with procedural 3D-printed casting forms, programmatic panoramic digiscoping, agentic coding workflow harnesses, and empirical market-structure studies.'
+			'Architecting multimodal agentic platforms centered on orchestration, tool use, and protocol integrations (MCP, A2A, ADK) in production.',
+			'Advising on federal AI governance and enablement while leading technical proposals across applied AI programs.',
+			'Tinkering outside work with procedural 3D-printed casting forms, programmatic panoramic digiscoping, agentic coding workflows, and empirical market-structure studies.'
 		]
 	},
 	experience: [
@@ -65,7 +65,7 @@ export const aboutData = {
 			location: 'Arlington, VA',
 			period: 'Jan 2024 — Present',
 			highlights: [
-				'Technical lead guiding small-to-mid-size engineering teams delivering a multimodal agentic AI platform over enterprise-scale, multi-modal data for a large government agency—spanning complex agentic orchestration, tool use, sandboxing, delegation (ADK, FastMCP), information disclosure controls, AWS/GCP FastAPI microservices, and MCP/A2A integrations.',
+				'Technical lead guiding small-to-mid-size engineering teams delivering a multimodal agentic AI platform over enterprise-scale, multi-modal data for a large government agency—spanning complex agentic orchestration, tool use, delegation (ADK, FastMCP), information disclosure controls, AWS/GCP FastAPI microservices, and MCP/A2A integrations.',
 				'Technical lead for a specialized AI audio interview assistant (serving dozens of domain practitioners) and full-stack developer for an enterprise-wide AI chat assistant scaling to tens of thousands of agency users.',
 				'Technical lead and subject matter expert for AI modernization, client engagement, stakeholder communications, and guidance and policy materials supporting AI governance and enablement.',
 				'Lead technical writer and contributor across BAAs, RFIs, and RFPs focused on applied AI technologies, methodologies, and scientific applications.'
@@ -141,7 +141,7 @@ export const aboutData = {
 			{
 				title: 'University Physics Competition',
 				distinction: '2× Silver Medal',
-				organization: 'University Physics Competition',
+				organization: 'International Undergraduate Physics Modeling Competition',
 				year: '2013, 2014'
 			}
 		] satisfies HonorItem[],
@@ -208,7 +208,7 @@ export const aboutData = {
 				'MCP & A2A',
 				'ADK',
 				'FastMCP',
-				'Tool Use & Sandboxing',
+				'Tool Use & Delegation',
 				'PyTorch',
 				'TensorFlow',
 				'Hugging Face (Transformers, PEFT)',

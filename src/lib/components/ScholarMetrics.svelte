@@ -59,7 +59,7 @@
 	<dl class="mt-5 grid grid-cols-3 gap-2.5 sm:gap-4 print:mt-2 print:gap-2">
 		{#each stats as stat (stat.label)}
 			<div
-				class="rounded-2xl bg-surface-container p-3.5 sm:p-4 print:rounded print:border print:border-black/15 print:bg-transparent print:p-2"
+				class="rounded-2xl bg-surface-container p-3.5 sm:p-4 print:rounded print:border print:border-neutral-400 print:bg-transparent print:p-2"
 			>
 				<dt class="text-xs font-medium text-on-surface-variant print:text-[10px]">{stat.label}</dt>
 				<dd

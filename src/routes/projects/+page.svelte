@@ -57,9 +57,8 @@
 		</span>
 		<h1 class="text-3xl font-bold tracking-tight text-on-surface sm:text-4xl">Projects</h1>
 		<p class="max-w-2xl text-base leading-relaxed text-on-surface-variant">
-			Complex agentic AI platforms, tool-use and sandboxing architectures, multimodal applications,
-			federal AI governance and capture, and published ML research across scientific NLP and HPC
-			physics.
+			Complex agentic AI platforms, tool-use architectures, multimodal applications, federal AI
+			governance and capture, and published ML research across scientific NLP and HPC physics.
 		</p>
 	</header>
 

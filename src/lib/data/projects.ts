@@ -52,7 +52,7 @@ export const projects: Project[] = [
 		context: 'Booz Allen Hamilton · Large Federal Agency',
 		domain: 'industry',
 		summary:
-			'Technical lead guiding a small-to-mid-size engineering team building a multimodal agentic AI platform over enterprise-scale, multi-modal agency data—architecting complex agentic orchestration, tool use, sandboxing, delegation workflows (ADK, FastMCP), information disclosure controls, containerized FastAPI microservices on AWS/GCP, and MCP/A2A integrations.',
+			'Technical lead guiding a small-to-mid-size engineering team building a multimodal agentic AI platform over enterprise-scale, multi-modal agency data—architecting complex agentic orchestration, tool use, delegation workflows (ADK, FastMCP), information disclosure controls, containerized FastAPI microservices on AWS/GCP, and MCP/A2A integrations.',
 		year: '2024–Present',
 		status: 'Active',
 		tags: ['Agentic & Multimodal AI', 'Full-Stack & Cloud'],
