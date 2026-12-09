@@ -47,8 +47,8 @@ export interface HonorItem {
 export const aboutData = {
 	headline: 'Lead AI/ML Engineer building applied agentic systems and full-stack AI software.',
 	paragraphs: [
-		'I lead engineering teams building applied AI software—primarily multimodal agentic platforms, tool-use workflows, and full-stack cloud applications supporting everyone from small specialist groups to enterprise-wide userbases. Alongside hands-on architecture, I advise on federal AI governance and enablement and lead technical writing across proposals and research solicitations.',
-		'Before moving into applied AI engineering, I trained as a computational physicist and ML researcher—earning my PhD at Louisiana State University using unsupervised learning and HPC simulations to study phase transitions, building scientific NLP and LLM extraction pipelines at Berkeley Lab, and working on on-premise LLM alignment and predictive modeling at Meru. That path from physics and custom model development to production agentic systems shapes how I approach hard engineering problems today.'
+		'I lead engineering teams building applied AI software, primarily multimodal agentic platforms, tool-use workflows, and full-stack cloud applications supporting everyone from small specialist groups to enterprise-wide userbases. Alongside hands-on architecture, I advise on federal AI governance and enablement and lead technical writing across proposals and research solicitations.',
+		'Before moving into applied AI engineering, I trained as a computational physicist and ML researcher. I earned my PhD at Louisiana State University using unsupervised learning and HPC simulations to study phase transitions, built scientific NLP and LLM extraction pipelines at Berkeley Lab, and worked on on-premise LLM alignment and predictive modeling at Meru. Across all of it, from automating phase-transition analysis and scientific literature extraction to orchestrating agentic workflows, the common thread is digging into hard, open-ended processes and finding cleaner, automated ways to solve them.'
 	],
 	now: {
 		updated: 'December 2026',
@@ -63,9 +63,9 @@ export const aboutData = {
 			role: 'Lead AI/ML Engineer',
 			organization: 'Booz Allen Hamilton',
 			location: 'Arlington, VA',
-			period: 'Jan 2024 — Present',
+			period: 'Jan 2024 – Present',
 			highlights: [
-				'Technical lead guiding small-to-mid-size engineering teams delivering a multimodal agentic AI platform over enterprise-scale, multi-modal data for a large government agency—spanning complex agentic orchestration, tool use, delegation (ADK, FastMCP), information disclosure controls, AWS/GCP FastAPI microservices, and MCP/A2A integrations.',
+				'Technical lead guiding small-to-mid-size engineering teams delivering a multimodal agentic AI platform over enterprise-scale, multi-modal data for a large government agency, spanning complex agentic orchestration, tool use, delegation (ADK, FastMCP), information disclosure controls, AWS/GCP FastAPI microservices, and MCP/A2A integrations.',
 				'Technical lead for a specialized AI audio interview assistant (serving dozens of domain practitioners) and full-stack developer for an enterprise-wide AI chat assistant scaling to tens of thousands of agency users.',
 				'Technical lead and subject matter expert for AI modernization, client engagement, stakeholder communications, and guidance and policy materials supporting AI governance and enablement.',
 				'Lead technical writer and contributor across BAAs, RFIs, and RFPs focused on applied AI technologies, methodologies, and scientific applications.'
@@ -75,7 +75,7 @@ export const aboutData = {
 			role: 'Applied ML Research Scientist',
 			organization: 'Meru',
 			location: 'San Francisco Bay Area',
-			period: 'Jul 2023 — Oct 2023',
+			period: 'Jul 2023 – Oct 2023',
 			highlights: [
 				'Built a fully on-premise retrieval-augmented generation (RAG) system and a one-shot information extraction pipeline with a novel sampling mechanism.',
 				'Performed SFT and DPO alignment training using PyTorch and Hugging Face PEFT adapters with Llama-2 for answer synthesis in the on-premise RAG stack.',
@@ -86,7 +86,7 @@ export const aboutData = {
 			role: 'Postdoctoral Fellow',
 			organization: 'Berkeley Lab',
 			location: 'Berkeley, CA',
-			period: 'Jan 2021 — Jun 2023',
+			period: 'Jan 2021 – Jun 2023',
 			highlights: [
 				'Trained custom domain-specific BERT models (MatBERT) with PyTorch and Hugging Face Transformers on materials science and chemistry literature for Named Entity Recognition (NER), plus an abstract-conditioned scientific title recommendation model.',
 				'Built full synthesis procedure structured information extraction pipelines from materials science and chemistry articles using GPT-3/3.5/4 with SFT and few-shot prompting.'
@@ -96,7 +96,7 @@ export const aboutData = {
 			role: 'Postdoctoral Researcher',
 			organization: 'Louisiana State University',
 			location: 'Baton Rouge, LA',
-			period: 'Aug 2020 — Dec 2020',
+			period: 'Aug 2020 – Dec 2020',
 			highlights: [
 				'Designed, built, and trained an unsupervised convolutional InfoCGAN on 2D isotropic Ising model simulations for phase classification.',
 				'Modeled US COVID-19 propagation and evaluated the impact of mitigation measures and state reopening policies.'
@@ -106,7 +106,7 @@ export const aboutData = {
 			role: 'Graduate Research Assistant (PhD in Physics)',
 			organization: 'Louisiana State University',
 			location: 'Baton Rouge, LA',
-			period: 'Aug 2015 — Aug 2020',
+			period: 'Aug 2015 – Aug 2020',
 			highlights: [
 				'Developed novel ML methods using PCA and t-SNE over large-scale HPC molecular dynamics simulations (LAMMPS, SLURM/PBS) to identify structural transitions and predict melting points of monatomic metals.',
 				'Designed, built, and trained custom variational autoencoders (VAEs) over HPC Monte Carlo simulations of 2D isotropic and anisotropic Ising models to extract crossover regions and critical points, alongside dense neural network interatomic potentials and neural solvers for small quantum clusters.',
@@ -118,7 +118,7 @@ export const aboutData = {
 		{
 			degree: 'Doctor of Philosophy (PhD), Physics',
 			institution: 'Louisiana State University',
-			period: 'Aug 2015 — Aug 2020',
+			period: 'Aug 2015 – Aug 2020',
 			details: 'Dissertation: Identifying Structure Transitions Using Machine Learning Methods',
 			linkUrl: 'https://repository.lsu.edu/gradschool_dissertations/5311',
 			linkLabel: 'Read dissertation'
@@ -126,7 +126,7 @@ export const aboutData = {
 		{
 			degree: 'Bachelor of Science (BS), Physics & Mathematics',
 			institution: 'Saint Louis University',
-			period: 'Aug 2011 — May 2015',
+			period: 'Aug 2011 – May 2015',
 			details: 'Minor in Computer Science'
 		}
 	] satisfies EducationItem[],
@@ -276,7 +276,7 @@ export const aboutData = {
 			{
 				title: 'Fabrication & 3D-Printed Casting Forms',
 				summary:
-					'Spending time with blacksmiths and woodworkers—and developing novel procedural mesh-generation workflows for 3D printing casting forms to help friends with fabrication projects.',
+					'Spending time with blacksmiths and woodworkers, and developing novel procedural mesh-generation workflows for 3D printing casting forms to help friends with fabrication projects.',
 				icon: 'wrench'
 			},
 			{

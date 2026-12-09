@@ -59,7 +59,7 @@ export const dissertation: DissertationRecord = {
 	institution: 'Louisiana State University · Department of Physics & Astronomy',
 	date: 'July 2020',
 	summary:
-		'Develops unsupervised and deep learning methodologies—spanning PCA, t-SNE, clustering, and variational autoencoders—to identify structural transitions, predict monatomic metal melting temperatures, and map phase crossover regions and critical points from raw HPC molecular dynamics and lattice simulation data without predefined order parameters.',
+		'Develops unsupervised and deep learning methodologies (PCA, t-SNE, clustering, and variational autoencoders) to identify structural transitions, predict monatomic metal melting temperatures, and map phase crossover regions and critical points from raw HPC molecular dynamics and lattice simulation data without predefined order parameters.',
 	topics: [
 		'Unsupervised ML',
 		'PCA & t-SNE',

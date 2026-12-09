@@ -68,8 +68,8 @@
 				Research, Publications &amp; Talks
 			</h1>
 			<p class="max-w-2xl text-base leading-relaxed text-on-surface-variant">
-				Doctoral dissertation, peer-reviewed papers, and preprints tracked against Google
-				Scholar—with conference presentations listed separately below.
+				Doctoral dissertation, peer-reviewed papers, and preprints tracked against Google Scholar,
+				with conference presentations listed separately below.
 			</p>
 		</header>
 

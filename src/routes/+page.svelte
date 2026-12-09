@@ -216,8 +216,8 @@
 				Want to connect or collaborate?
 			</h2>
 			<p class="text-sm leading-relaxed text-on-primary-container/85">
-				Always glad to talk about applied AI, agentic systems, technical leadership, or scientific
-				computing.
+				Always glad to talk shop on hard problems: agentic systems, process automation, applied AI,
+				or scientific computing.
 			</p>
 		</div>
 

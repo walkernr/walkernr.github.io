@@ -32,7 +32,7 @@ export const siteConfig = {
 	status: 'Lead AI/ML Engineer · PhD in Physics',
 	tagline: 'Architecting complex agentic AI systems.',
 	intro:
-		"I'm a Lead AI/ML Engineer with a PhD in Physics, focused on turning frontier AI into reliable software. My work centers on agentic orchestration, tool use, and full-stack multimodal applications—informed by a research background in scientific machine learning, NLP, and high-performance computing.",
+		"I'm a Lead AI/ML Engineer with a PhD in Physics who loves turning complex, open-ended problems into automated workflows and working software. My work centers on agentic orchestration, tool use, and multimodal applications, grounded in a background in scientific machine learning, NLP, and high-performance computing.",
 	corePillars: [
 		{
 			title: 'Agentic Systems & Tool Use',
@@ -49,7 +49,7 @@ export const siteConfig = {
 		{
 			title: 'Scientific ML & Technical Leadership',
 			summary:
-				'PhD-level depth in computational physics, HPC, and custom modeling—paired with AI governance, technical strategy, and client leadership.',
+				'PhD-level depth in computational physics, HPC, and custom modeling, paired with AI governance, technical strategy, and client leadership.',
 			icon: 'compass'
 		}
 	] satisfies CorePillar[],
