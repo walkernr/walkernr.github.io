@@ -68,10 +68,11 @@
 		{#if project.links && project.links.length > 0}
 			<div class="flex flex-wrap items-center gap-2 pt-1">
 				{#each project.links as link, index (link.url + link.label)}
+					{@const isExternal = link.url.startsWith('http')}
 					<a
 						href={link.url}
-						target="_blank"
-						rel="noopener noreferrer"
+						target={isExternal ? '_blank' : undefined}
+						rel={isExternal ? 'noopener noreferrer' : undefined}
 						class="inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-colors {index ===
 						0
 							? 'bg-primary-container text-on-primary-container hover:opacity-90'
@@ -81,7 +82,7 @@
 							<Icon name={link.icon} size={13} />
 						{/if}
 						<span>{link.label}</span>
-						<Icon name="arrow-up-right" size={13} />
+						<Icon name={isExternal ? 'arrow-up-right' : 'arrow-right'} size={13} />
 					</a>
 				{/each}
 			</div>

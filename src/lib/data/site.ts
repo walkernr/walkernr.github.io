@@ -56,7 +56,8 @@ export const siteConfig = {
 	nav: [
 		{ label: 'Home', href: '/', icon: 'home' },
 		{ label: 'Projects', href: '/projects', icon: 'folder' },
-		{ label: 'Research', href: '/writing', icon: 'book' },
+		{ label: 'Research', href: '/research', icon: 'graduation-cap' },
+		{ label: 'Writing', href: '/writing', icon: 'book' },
 		{ label: 'About', href: '/about', icon: 'user' }
 	] satisfies NavItem[],
 	socials: [

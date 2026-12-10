@@ -57,7 +57,7 @@
 	class="fixed inset-x-0 bottom-0 z-40 border-t border-outline-variant/50 bg-surface-container/95 backdrop-blur-md md:hidden print:hidden"
 >
 	<div
-		class="mx-auto grid max-w-md grid-cols-4 px-2 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
+		class="mx-auto grid max-w-md grid-cols-5 px-1 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
 	>
 		{#each siteConfig.nav as item (item.href)}
 			{@const active = isActive(item.href, page.url.pathname)}
@@ -69,7 +69,7 @@
 					: 'text-on-surface-variant'}"
 			>
 				<span
-					class="inline-flex h-8 w-16 items-center justify-center rounded-full transition-colors duration-200 {active
+					class="inline-flex h-8 w-14 items-center justify-center rounded-full transition-colors duration-200 {active
 						? 'bg-secondary-container text-on-secondary-container'
 						: 'hover:bg-surface-container-high'}"
 				>

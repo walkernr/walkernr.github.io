@@ -288,7 +288,7 @@ export const aboutData = {
 			{
 				title: 'Software Craft & Empirical Market Studies',
 				summary:
-					'Exploring AI-driven word games, automated development workflow frameworks for agentic coding harnesses, and large empirical studies of mid-frequency market structure.',
+					'Building an AI-generated Connections web app, automated development workflow frameworks for agentic coding harnesses, and large empirical studies of mid-frequency market structure.',
 				icon: 'code'
 			}
 		] satisfies PersonalInterest[]

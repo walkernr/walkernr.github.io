@@ -59,7 +59,7 @@
 						<Icon name="arrow-right" size={16} />
 					</a>
 					<a
-						href="/writing"
+						href="/research"
 						class="inline-flex items-center gap-2 rounded-full bg-secondary-container px-6 py-2.5 text-sm font-semibold text-on-secondary-container transition-opacity hover:opacity-90"
 					>
 						<span>Papers &amp; talks</span>
@@ -141,6 +141,74 @@
 		</div>
 	</section>
 
+	<!-- Personal Builds -->
+	{#if data.personalProjects.length > 0}
+		<section aria-labelledby="personal-projects-heading" class="space-y-5">
+			<div class="flex flex-wrap items-end justify-between gap-3">
+				<div>
+					<h2
+						id="personal-projects-heading"
+						class="text-xl font-bold tracking-tight text-on-surface sm:text-2xl"
+					>
+						Personal builds
+					</h2>
+					<p class="mt-1 text-sm text-on-surface-variant">
+						Open-source apps and side projects built outside of work.
+					</p>
+				</div>
+
+				<a
+					href="/projects?domain=personal"
+					class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition-colors hover:bg-surface-container"
+				>
+					<span>Personal projects</span>
+					<Icon name="arrow-right" size={15} />
+				</a>
+			</div>
+
+			<div
+				class="grid grid-cols-1 gap-4 {data.personalProjects.length > 1 ? 'md:grid-cols-2' : ''}"
+			>
+				{#each data.personalProjects as project (project.id)}
+					<ProjectCard {project} />
+				{/each}
+			</div>
+		</section>
+	{/if}
+
+	<!-- Recent Writing (auto-populated from src/content/writing/*.md) -->
+	{#if data.recentPosts.length > 0}
+		<section aria-labelledby="recent-writing-heading" class="space-y-5">
+			<div class="flex flex-wrap items-end justify-between gap-3">
+				<div>
+					<h2
+						id="recent-writing-heading"
+						class="text-xl font-bold tracking-tight text-on-surface sm:text-2xl"
+					>
+						Recent writing
+					</h2>
+					<p class="mt-1 text-sm text-on-surface-variant">
+						Build logs, engineering notes, and technical essays.
+					</p>
+				</div>
+
+				<a
+					href="/writing"
+					class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition-colors hover:bg-surface-container"
+				>
+					<span>All writing</span>
+					<Icon name="arrow-right" size={15} />
+				</a>
+			</div>
+
+			<div class="space-y-3">
+				{#each data.recentPosts as post (post.slug)}
+					<PostRow {post} />
+				{/each}
+			</div>
+		</section>
+	{/if}
+
 	<!-- Research & Publications -->
 	<section aria-labelledby="research-heading" class="space-y-5">
 		<div class="flex flex-wrap items-end justify-between gap-3">
@@ -157,7 +225,7 @@
 			</div>
 
 			<a
-				href="/writing"
+				href="/research"
 				class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition-colors hover:bg-surface-container"
 			>
 				<span>Dissertation, {data.totalPaperCount} papers &amp; talks</span>
@@ -173,39 +241,6 @@
 			{/each}
 		</div>
 	</section>
-
-	<!-- Optional Notes Section (appears automatically when Markdown posts are added) -->
-	{#if data.recentPosts.length > 0}
-		<section aria-labelledby="recent-writing-heading" class="space-y-5">
-			<div class="flex flex-wrap items-end justify-between gap-3">
-				<div>
-					<h2
-						id="recent-writing-heading"
-						class="text-xl font-bold tracking-tight text-on-surface sm:text-2xl"
-					>
-						Recent notes
-					</h2>
-					<p class="mt-1 text-sm text-on-surface-variant">
-						Technical essays and engineering notes.
-					</p>
-				</div>
-
-				<a
-					href="/writing#notes"
-					class="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-primary transition-colors hover:bg-surface-container"
-				>
-					<span>All notes</span>
-					<Icon name="arrow-right" size={15} />
-				</a>
-			</div>
-
-			<div class="space-y-3">
-				{#each data.recentPosts as post (post.slug)}
-					<PostRow {post} />
-				{/each}
-			</div>
-		</section>
-	{/if}
 
 	<!-- Soft Tonal Connect Banner -->
 	<section

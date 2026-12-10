@@ -1,5 +1,5 @@
 export type ProjectStatus = 'Active' | 'Shipped' | 'Research' | 'Advisory';
-export type ProjectDomain = 'industry' | 'academic';
+export type ProjectDomain = 'industry' | 'academic' | 'personal';
 
 /**
  * Controlled project tag taxonomy ordered from current AI/engineering focus
@@ -41,7 +41,7 @@ export interface Project {
 }
 
 /**
- * Industry, advisory, and academic research workstreams.
+ * Industry, advisory, personal, and academic research workstreams.
  * Academic projects map directly to peer-reviewed publications and conference talks.
  */
 export const projects: Project[] = [
@@ -129,6 +129,37 @@ export const projects: Project[] = [
 		status: 'Shipped',
 		tags: ['Statistical & Predictive ML'],
 		featured: false
+	},
+
+	// --- Personal Projects ---
+	{
+		id: 'connections-ai-puzzles',
+		title: 'Connections: AI-Generated Word Puzzles',
+		context: 'Personal Project · Live Web App',
+		domain: 'personal',
+		summary:
+			'Built after my girlfriend and I made NYT Connections a Sunday brunch ritual and quickly tore through the official archive. Generates fresh puzzles with Gemini 4 on Vertex AI using structured explanation-first schemas, few-shot sampling, optional Google Search grounding, and a rolling Firestore taboo list to prevent repeat categories. Runs as a single scale-to-zero Cloud Run container combining Python 3.13/FastAPI, SvelteKit 3 + Material 3, Firestore persistence, and Google Sign-In with in-app access requests.',
+		year: '2025–Present',
+		status: 'Shipped',
+		tags: ['LLMs & NLP', 'Full-Stack & Cloud'],
+		featured: false,
+		links: [
+			{
+				label: 'Live App',
+				url: 'https://connections.walkernr.com/',
+				icon: 'arrow-up-right'
+			},
+			{
+				label: 'GitHub',
+				url: 'https://github.com/walkernr/connections',
+				icon: 'github'
+			},
+			{
+				label: 'Read writeup',
+				url: '/writing/building-ai-connections',
+				icon: 'file-text'
+			}
+		]
 	},
 
 	// --- Academic & HPC Research (mapped closely to publications) ---
@@ -319,6 +350,10 @@ export const projects: Project[] = [
 
 export function getFeaturedProjects(): Project[] {
 	return projects.filter((project) => project.featured);
+}
+
+export function getPersonalProjects(): Project[] {
+	return projects.filter((project) => project.domain === 'personal');
 }
 
 export function getProjectTagCounts(

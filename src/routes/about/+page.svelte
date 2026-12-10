@@ -288,7 +288,7 @@
 		</div>
 	</section>
 
-	<!-- Research Impact (paired with full bibliography on /writing) -->
+	<!-- Research Impact (paired with full bibliography on /research) -->
 	<section aria-labelledby="research-summary-heading" class="cv-card space-y-4 print:space-y-2">
 		<div class="flex flex-wrap items-end justify-between gap-3 print:block">
 			<div>
@@ -306,7 +306,7 @@
 			</div>
 
 			<a
-				href="/writing"
+				href="/research"
 				class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-secondary-container px-4 py-2 text-xs font-semibold text-on-secondary-container transition-opacity hover:opacity-90 print:hidden"
 			>
 				<span>Browse full research</span>
